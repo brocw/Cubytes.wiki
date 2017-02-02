@@ -1,4 +1,4 @@
-***Planned Features***
+# Planned Features
 
 * Collision with Walls
 * Points
@@ -7,7 +7,7 @@
 * Sound
 * Title / Game Over Screens
 
-***Implemented Features***
+# Implemented Features
 
 * Player Movement 
 * Drawing of walls and player
