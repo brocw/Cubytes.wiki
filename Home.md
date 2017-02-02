@@ -1,3 +1,3 @@
 Welcome to the AssaultCube wiki!
 
-Here's the roadmap.
+There's more pages leading to more cool stuff. Go there.
