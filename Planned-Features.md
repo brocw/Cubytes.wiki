@@ -6,6 +6,7 @@
 * Multiple Levels
 * Sound
 * Title / Game Over Screens
+* Visual Level Editor (thx to Trybane)
 
 # Implemented Features
 
