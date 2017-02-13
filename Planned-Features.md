@@ -1,6 +1,5 @@
 # Planned Features
 
-* Collision with Walls
 * Points
 * Level End
 * Multiple Levels
@@ -13,3 +12,4 @@
 * Player Movement 
 * Drawing of walls and player
 * Workflow for creating maps / levels
+* Collision with Walls
